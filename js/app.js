@@ -1,4 +1,8 @@
 /* Screens: sign in → (📌 an assignment) → pick a size, a way, a level, remainders → the round → how it went. */
+// A refresh opens at the top of the page (Marcos 12/10, a picture of a refreshed page cut off at the top: "when i
+// refresh, why is it starting there … im referring to the spot on the page"; 12/11 "Yes, all 38"). Chrome otherwise
+// puts a refreshed page back near where it was scrolled.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 (function () {
   'use strict';
   var MP = window.MP, N = MP.numbers, A = MP.assign, LOGIN_KEY = 'mult_student_v1';
