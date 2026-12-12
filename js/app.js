@@ -188,7 +188,7 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     var again = $('again-btn'), back = $('menu-btn');
     again.classList.toggle('hidden', !!a || !!next);
     back.innerHTML = next ? '📌 Next Assignment<span class="btn-sub">You have ' + list.filter(function (x) { return !A.finished(x); }).length + ' more.</span>'
-      : '📋 Back to My Menu<span class="btn-sub">Pick something else. You stay signed in.</span>';
+      : '📋 Back to My Menu<span class="btn-sub">Pick something else.' + (window.SHARE_MODE ? '' : ' You stay signed in.') + '</span>';   // a guest never signs in (12/11)
     show('end');
     MP.voice.say($('end-title').textContent + (a || !s.total ? '' : ' ' + $('end-right').textContent + '.'));
     if (a) refreshList();
